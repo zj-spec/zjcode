@@ -1,0 +1,28 @@
+# WorkBuddy 本地项目数据
+.workbuddy/
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志与临时文件
+*.log
+*.tmp
+*.temp
+
+# 依赖与常见构建产物
+node_modules/
+dist/
+build/
+__pycache__/
+*.py[cod]
+
+# 本地环境变量
+.env
+.env.*
